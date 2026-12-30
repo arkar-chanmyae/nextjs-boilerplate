@@ -6,5 +6,6 @@ export async function GET() {
     status: "ok",
     time: new Date().toISOString(),
     version: "0.1.0",
+    uptimeSeconds: Math.floor(process.uptime()),
   });
 }

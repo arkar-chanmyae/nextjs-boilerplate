@@ -23,6 +23,7 @@ export function HealthStatus() {
         <p className="text-sm text-muted-foreground">
           {data.time}
           {data.version ? ` · v${data.version}` : null}
+          {data.uptimeSeconds !== undefined ? ` · up ${data.uptimeSeconds}s` : null}
         </p>
       </div>
     </div>

@@ -9,6 +9,7 @@ export const HealthSchema = z.object({
   status: z.string(),
   time: z.string(),
   version: z.string().optional(),
+  uptimeSeconds: z.number().nonnegative().optional(),
 });
 
 export type Health = z.infer<typeof HealthSchema>;
